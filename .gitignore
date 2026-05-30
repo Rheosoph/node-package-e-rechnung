@@ -1,0 +1,25 @@
+# Rust build output
+/target/
+
+# Generated Flow-Like WASM artifact
+/node.wasm
+
+# Local environment and editor files
+.DS_Store
+.env
+.env.*
+!.env.example
+.vscode/
+.idea/
+
+# Logs and temporary files
+*.log
+*.tmp
+*.swp
+*~
+
+# Local Codacy CLI generated data
+.codacy/
+
+# Local IDE/Codacy assistant instructions
+.github/instructions/codacy.instructions.md

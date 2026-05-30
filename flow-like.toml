@@ -1,0 +1,31 @@
+description = "Flow-Like WASM nodes for reading, writing, validating, transforming, transporting, and archiving E-Rechnungen"
+id = "com.flow-like.e-rechnung"
+keywords = [
+    "e-rechnung",
+    "xrechnung",
+    "zugferd",
+    "factur-x",
+    "en16931",
+    "peppol",
+    "invoice",
+]
+license = "MIT OR Apache-2.0"
+manifest_version = 1
+name = "E-Rechnung Nodes"
+repository = "https://github.com/Rheosoph/node-package-e-rechnung"
+version = "0.1.0"
+
+[[authors]]
+name = "Flow-Like"
+
+[[nodes]]
+category = "E-Rechnung"
+description = "The WASM component auto-registers the full E-Rechnung catalog from Rust, with files and PDFs represented as FlowPath handles."
+id = "e_rechnung_catalog"
+name = "E-Rechnung Catalog"
+
+# Resource limits for the package sandbox (memory & timeout).
+# Permissions are declared per-node in Rust code via `node.add_permission(NodePermission::*)`.
+[permissions]
+memory = "standard"
+timeout = "extended"
